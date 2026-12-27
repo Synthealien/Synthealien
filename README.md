@@ -1,53 +1,57 @@
 Hello, world! I'm Synthealien. 👽
 
-Independent Developer · Digital Products
+Independent Developer · Digital Product Builder
 
-Exploring ideas. Combining possibilities. Building practical digital tools.
+I explore ideas, identify real-world problems, and build practical digital products.
+
+My focus is on creating useful tools, experimenting with new approaches, and turning ideas into working software.
 
 ---
 
 🧠 About Me
 
-I'm an independent developer interested in building digital products that solve practical problems.
+I'm an independent developer building digital products with a practical, problem-solving mindset.
 
-I enjoy exploring ideas, understanding user needs, and turning concepts into useful, functional tools.
+I enjoy exploring opportunities, understanding user needs, and transforming ideas into simple and useful solutions.
 
-My approach combines product thinking, hands-on development, experimentation, and AI-assisted workflows.
+My work combines product thinking, hands-on development, experimentation, and AI-assisted workflows.
 
-I'm continuously learning, building, and improving through real-world projects.
+I believe good products start with real problems — not unnecessary complexity.
 
-🚀 What I Do
+🚀 What I'm Building
 
-- Product Development — Turning ideas into functional digital tools.
-- Problem Solving — Exploring practical solutions to real-world problems.
-- Product Thinking — Focusing on usability, simplicity, and real value.
-- Continuous Learning — Experimenting, testing, and improving with every project.
+Client Document Portal
 
-🛠️ Featured Projects
+A document management portal designed for independent accountants, bookkeepers, and small accounting firms.
+
+Currently in development.
+
+"Explore the repository" (#)
 
 CSV Cleaner
 
-A browser-based tool designed to clean and process CSV files directly in your browser.
+A free browser-based tool that cleans CSV files locally, without uploading data to a server.
 
-- Local file processing.
-- Focus on data integrity and usability.
-- Public project repository.
+- Removes duplicate records.
+- Trims leading and trailing spaces.
+- Preserves the original file and its data structure.
+- Processes files directly in the browser.
 
-"Explore the repository →" (https://github.com/Synthealien/csv-cleaner)
+"Explore CSV Cleaner" (https://github.com/Synthealien/csv-cleaner)
 
-⚙️ Development Philosophy
+⚙️ My Approach
 
-- Build useful things, not unnecessary features.
-- Prioritize real problems over technical complexity.
-- Keep products simple and practical.
-- Test before claiming something works.
-- Learn, experiment, and improve continuously.
+- Build products around real problems.
+- Prioritize usefulness and simplicity.
+- Focus on the user experience.
+- Experiment, test, and improve.
+- Use AI as a development tool, not a substitute for thinking.
 
-🌐 Connect
+🌐 Find Me
 
-- GitHub: "@Synthealien" (https://github.com/Synthealien)
 - X: "@Synthealien" (https://x.com/Synthealien)
+- GitHub: "Synthealien" (https://github.com/Synthealien)
 
 ---
 
-Explore ideas. Synthesize possibilities. Build something useful.
+Exploring ideas. Building useful things.
