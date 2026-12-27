@@ -48,8 +48,8 @@ A free browser-based tool that cleans CSV files locally, without uploading data 
 
 🌐 Find Me
 
-- X: "@Synthealien" (https://x.com/Synthealien)
-- GitHub: "Synthealien" (https://github.com/Synthealien)
+- X: "@Synthealien" https://x.com/Synthealien
+- GitHub: "Synthealien" https://github.com/Synthealien
 
 ---
 
