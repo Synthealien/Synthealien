@@ -20,15 +20,14 @@ I believe good products start with real problems — not unnecessary complexity.
 
 🚀 What I'm Building
 
-Client Document Portal
+📄 Client Document Portal
 
 A document management portal designed for independent accountants, bookkeepers, and small accounting firms.
 
 Currently in development.
 
-"Explore the repository" (#)
 
-CSV Cleaner
+🧹 CSV Cleaner
 
 A free browser-based tool that cleans CSV files locally, without uploading data to a server.
 
@@ -37,7 +36,7 @@ A free browser-based tool that cleans CSV files locally, without uploading data 
 - Preserves the original file and its data structure.
 - Processes files directly in the browser.
 
-"Explore CSV Cleaner" (https://github.com/Synthealien/csv-cleaner)
+"Explore CSV Cleaner" https://github.com/Synthealien/csv-cleaner
 
 ⚙️ My Approach
 
